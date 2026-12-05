@@ -1,0 +1,5 @@
+dataset,source_rows,source_columns,total_missing_cells,candidate_key_nulls,candidate_key_distinct,candidate_key_duplicate_values
+customer_master,18000,22,2141,0,18000,0
+sales,18000,22,0,0,18000,0
+behaviour_events,18000,22,0,0,18000,0
+source_documentation,18000,22,0,0,18000,0

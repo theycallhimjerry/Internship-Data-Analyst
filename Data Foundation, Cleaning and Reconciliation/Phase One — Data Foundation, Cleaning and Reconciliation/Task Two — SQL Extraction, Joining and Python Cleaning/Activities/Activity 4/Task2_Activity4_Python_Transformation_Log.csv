@@ -1,0 +1,15 @@
+dataset,field,transformation_or_check,issue_count,record_handling
+customer,snapshot_date,Parse to UTC ISO-8601 companion field; retain source date column,0,No rows removed
+customer,registration_date,Parse to UTC ISO-8601 companion field; retain source date column,0,No rows removed
+customer,last_activity_date,Parse to UTC ISO-8601 companion field; retain source date column,0,No rows removed
+customer,record_count,Preserve all 18000 source rows; no filtering or deduplication,0,Output rows=18000; source rows=18000
+sales,transaction_date,Parse to UTC ISO-8601 companion field; retain source date column,0,No rows removed
+sales,unit_price,Create 2-decimal companion field; preserve original field,0,No rows removed
+sales,net_revenue,Create 2-decimal companion field; preserve original field,0,No rows removed
+sales,cost_amount,Create 2-decimal companion field; preserve original field,0,No rows removed
+sales,record_count,Preserve all 18000 source rows; no filtering or deduplication,0,Output rows=18000; source rows=18000
+events,event_date,Parse to UTC ISO-8601 companion field; retain source date column,0,No rows removed
+events,record_count,Preserve all 18000 source rows; no filtering or deduplication,0,Output rows=18000; source rows=18000
+docs,documentation_date,Parse to UTC ISO-8601 companion field; retain source date column,0,No rows removed
+docs,last_reviewed_date,Parse to UTC ISO-8601 companion field; retain source date column,0,No rows removed
+docs,record_count,Preserve all 18000 source rows; no filtering or deduplication,0,Output rows=18000; source rows=18000

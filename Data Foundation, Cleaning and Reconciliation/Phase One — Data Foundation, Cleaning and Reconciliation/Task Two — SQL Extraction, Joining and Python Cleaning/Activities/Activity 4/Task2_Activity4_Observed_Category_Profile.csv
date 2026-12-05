@@ -1,0 +1,115 @@
+dataset,field,observed_value,record_count,percentage_of_dataset,validation_note
+customer_master,segment,Active,2319,12.88,Observed value only; approved reference list not supplied
+customer_master,segment,At Risk,2277,12.65,Observed value only; approved reference list not supplied
+customer_master,segment,Low Value,2265,12.58,Observed value only; approved reference list not supplied
+customer_master,segment,Reactivated,2263,12.57,Observed value only; approved reference list not supplied
+customer_master,segment,New,2235,12.42,Observed value only; approved reference list not supplied
+customer_master,segment,Churned,2234,12.41,Observed value only; approved reference list not supplied
+customer_master,segment,High Value,2212,12.29,Observed value only; approved reference list not supplied
+customer_master,segment,Dormant,2195,12.19,Observed value only; approved reference list not supplied
+customer_master,region_code,E,3663,20.35,Observed value only; approved reference list not supplied
+customer_master,region_code,W,3659,20.33,Observed value only; approved reference list not supplied
+customer_master,region_code,N,3631,20.17,Observed value only; approved reference list not supplied
+customer_master,region_code,S,3578,19.88,Observed value only; approved reference list not supplied
+customer_master,region_code,C,3469,19.27,Observed value only; approved reference list not supplied
+customer_master,channel_preference,Phone,3050,16.94,Observed value only; approved reference list not supplied
+customer_master,channel_preference,App,3032,16.84,Observed value only; approved reference list not supplied
+customer_master,channel_preference,Other,3024,16.8,Observed value only; approved reference list not supplied
+customer_master,channel_preference,Partner,2976,16.53,Observed value only; approved reference list not supplied
+customer_master,channel_preference,Store,2969,16.49,Observed value only; approved reference list not supplied
+customer_master,channel_preference,Online,2949,16.38,Observed value only; approved reference list not supplied
+customer_master,active_flag,No,9071,50.39,Observed value only; approved reference list not supplied
+customer_master,active_flag,Yes,8929,49.61,Observed value only; approved reference list not supplied
+customer_master,email_valid_flag,No,9020,50.11,Observed value only; approved reference list not supplied
+customer_master,email_valid_flag,Yes,8980,49.89,Observed value only; approved reference list not supplied
+customer_master,phone_valid_flag,Yes,9023,50.13,Observed value only; approved reference list not supplied
+customer_master,phone_valid_flag,No,8977,49.87,Observed value only; approved reference list not supplied
+customer_master,validation_status,Closed,2645,14.69,Observed value only; approved reference list not supplied
+customer_master,validation_status,Escalated,2624,14.58,Observed value only; approved reference list not supplied
+customer_master,validation_status,Under Review,2595,14.42,Observed value only; approved reference list not supplied
+customer_master,validation_status,In Progress,2585,14.36,Observed value only; approved reference list not supplied
+customer_master,validation_status,Resolved,2575,14.31,Observed value only; approved reference list not supplied
+customer_master,validation_status,Pending,2534,14.08,Observed value only; approved reference list not supplied
+customer_master,validation_status,Open,2442,13.57,Observed value only; approved reference list not supplied
+sales,product_category,Promotional,3025,16.81,Observed value only; approved reference list not supplied
+sales,product_category,Add-on,3025,16.81,Observed value only; approved reference list not supplied
+sales,product_category,Bundle,3018,16.77,Observed value only; approved reference list not supplied
+sales,product_category,Service,3006,16.7,Observed value only; approved reference list not supplied
+sales,product_category,Core,2972,16.51,Observed value only; approved reference list not supplied
+sales,product_category,Premium,2954,16.41,Observed value only; approved reference list not supplied
+sales,channel,Online,3074,17.08,Observed value only; approved reference list not supplied
+sales,channel,Phone,3025,16.81,Observed value only; approved reference list not supplied
+sales,channel,Partner,3024,16.8,Observed value only; approved reference list not supplied
+sales,channel,Other,2988,16.6,Observed value only; approved reference list not supplied
+sales,channel,App,2945,16.36,Observed value only; approved reference list not supplied
+sales,channel,Store,2944,16.36,Observed value only; approved reference list not supplied
+sales,region_code,W,3666,20.37,Observed value only; approved reference list not supplied
+sales,region_code,S,3642,20.23,Observed value only; approved reference list not supplied
+sales,region_code,N,3620,20.11,Observed value only; approved reference list not supplied
+sales,region_code,E,3555,19.75,Observed value only; approved reference list not supplied
+sales,region_code,C,3517,19.54,Observed value only; approved reference list not supplied
+sales,payment_status,Paid,4595,25.53,Observed value only; approved reference list not supplied
+sales,payment_status,Refunded,4516,25.09,Observed value only; approved reference list not supplied
+sales,payment_status,Failed,4492,24.96,Observed value only; approved reference list not supplied
+sales,payment_status,Pending,4397,24.43,Observed value only; approved reference list not supplied
+sales,promo_flag,No,9035,50.19,Observed value only; approved reference list not supplied
+sales,promo_flag,Yes,8965,49.81,Observed value only; approved reference list not supplied
+sales,return_flag,Yes,9138,50.77,Observed value only; approved reference list not supplied
+sales,return_flag,No,8862,49.23,Observed value only; approved reference list not supplied
+sales,data_clean_flag,Yes,9093,50.52,Observed value only; approved reference list not supplied
+sales,data_clean_flag,No,8907,49.48,Observed value only; approved reference list not supplied
+sales,outlier_flag,Yes,9007,50.04,Observed value only; approved reference list not supplied
+sales,outlier_flag,No,8993,49.96,Observed value only; approved reference list not supplied
+sales,validation_pass,Yes,9024,50.13,Observed value only; approved reference list not supplied
+sales,validation_pass,No,8976,49.87,Observed value only; approved reference list not supplied
+sales,active_flag,No,9058,50.32,Observed value only; approved reference list not supplied
+sales,active_flag,Yes,8942,49.68,Observed value only; approved reference list not supplied
+behaviour_events,event_type,Purchase,2626,14.59,Observed value only; approved reference list not supplied
+behaviour_events,event_type,View,2618,14.54,Observed value only; approved reference list not supplied
+behaviour_events,event_type,Support Contact,2607,14.48,Observed value only; approved reference list not supplied
+behaviour_events,event_type,Add to Cart,2566,14.26,Observed value only; approved reference list not supplied
+behaviour_events,event_type,Cancel,2540,14.11,Observed value only; approved reference list not supplied
+behaviour_events,event_type,Click,2527,14.04,Observed value only; approved reference list not supplied
+behaviour_events,event_type,Login,2516,13.98,Observed value only; approved reference list not supplied
+behaviour_events,channel,Partner,3060,17.0,Observed value only; approved reference list not supplied
+behaviour_events,channel,Phone,3029,16.83,Observed value only; approved reference list not supplied
+behaviour_events,channel,Other,2992,16.62,Observed value only; approved reference list not supplied
+behaviour_events,channel,App,2988,16.6,Observed value only; approved reference list not supplied
+behaviour_events,channel,Online,2978,16.54,Observed value only; approved reference list not supplied
+behaviour_events,channel,Store,2953,16.41,Observed value only; approved reference list not supplied
+behaviour_events,device_type,Tablet,4563,25.35,Observed value only; approved reference list not supplied
+behaviour_events,device_type,Other,4514,25.08,Observed value only; approved reference list not supplied
+behaviour_events,device_type,Desktop,4490,24.94,Observed value only; approved reference list not supplied
+behaviour_events,device_type,Mobile,4433,24.63,Observed value only; approved reference list not supplied
+behaviour_events,product_category,Add-on,3086,17.14,Observed value only; approved reference list not supplied
+behaviour_events,product_category,Core,3048,16.93,Observed value only; approved reference list not supplied
+behaviour_events,product_category,Bundle,3007,16.71,Observed value only; approved reference list not supplied
+behaviour_events,product_category,Promotional,2971,16.51,Observed value only; approved reference list not supplied
+behaviour_events,product_category,Premium,2970,16.5,Observed value only; approved reference list not supplied
+behaviour_events,product_category,Service,2918,16.21,Observed value only; approved reference list not supplied
+behaviour_events,data_quality_flag,Fair,6049,33.61,Observed value only; approved reference list not supplied
+behaviour_events,data_quality_flag,Good,6017,33.43,Observed value only; approved reference list not supplied
+behaviour_events,data_quality_flag,Poor,5934,32.97,Observed value only; approved reference list not supplied
+behaviour_events,region_code,E,3663,20.35,Observed value only; approved reference list not supplied
+behaviour_events,region_code,C,3612,20.07,Observed value only; approved reference list not supplied
+behaviour_events,region_code,N,3608,20.04,Observed value only; approved reference list not supplied
+behaviour_events,region_code,S,3589,19.94,Observed value only; approved reference list not supplied
+behaviour_events,region_code,W,3528,19.6,Observed value only; approved reference list not supplied
+behaviour_events,conversion_flag,No,9044,50.24,Observed value only; approved reference list not supplied
+behaviour_events,conversion_flag,Yes,8956,49.76,Observed value only; approved reference list not supplied
+behaviour_events,bounce_flag,Yes,9004,50.02,Observed value only; approved reference list not supplied
+behaviour_events,bounce_flag,No,8996,49.98,Observed value only; approved reference list not supplied
+behaviour_events,anomaly_flag,Yes,9122,50.68,Observed value only; approved reference list not supplied
+behaviour_events,anomaly_flag,No,8878,49.32,Observed value only; approved reference list not supplied
+behaviour_events,validated_flag,No,9115,50.64,Observed value only; approved reference list not supplied
+behaviour_events,validated_flag,Yes,8885,49.36,Observed value only; approved reference list not supplied
+behaviour_events,segment_at_event,Active,2335,12.97,Observed value only; approved reference list not supplied
+behaviour_events,segment_at_event,Low Value,2294,12.74,Observed value only; approved reference list not supplied
+behaviour_events,segment_at_event,At Risk,2283,12.68,Observed value only; approved reference list not supplied
+behaviour_events,segment_at_event,High Value,2258,12.54,Observed value only; approved reference list not supplied
+behaviour_events,segment_at_event,Reactivated,2233,12.41,Observed value only; approved reference list not supplied
+behaviour_events,segment_at_event,Dormant,2216,12.31,Observed value only; approved reference list not supplied
+behaviour_events,segment_at_event,New,2191,12.17,Observed value only; approved reference list not supplied
+behaviour_events,segment_at_event,Churned,2190,12.17,Observed value only; approved reference list not supplied
+behaviour_events,active_flag,No,9035,50.19,Observed value only; approved reference list not supplied
+behaviour_events,active_flag,Yes,8965,49.81,Observed value only; approved reference list not supplied
