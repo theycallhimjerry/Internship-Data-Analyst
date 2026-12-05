@@ -1,0 +1,6 @@
+activity,required_area,status,evidence,outstanding_issue
+Task Two Activity 1,Extraction specification,Created,Task2_Activity1_Extraction_Specification.csv,No external sign-off recorded
+Task Two Activity 2,SQL extraction and validation,Executed in SQLite; evidence created,Task2_Activity2_SQL_Extraction_Validation.sql; Task2_Activity2_SQL_Execution_Log.csv,Execution is not equivalent to business approval
+Task Two Activity 3,Join investigation,Investigated; relationships unresolved,Task2_Activity3_Detailed_Join_Reconciliation.csv; Task2_Activity3_Join_and_Category_QA_v1_1.xlsx,Sales-events join causes many-to-many row multiplication; do not combine
+Task Two Activity 4,Python cleaning,Conservative v1 outputs created,Task2_Activity4_Python_Cleaning_v1.py; transformation log; prepared CSVs,"Category values profiled, but no approved category reference list supplied"
+Task Two Activity 5,Processing history and handover,Partially documented,Task2_Activity5_Assumption_and_Method_Log_Updated.csv; Task2_Activity5_Prepared_Dataset_Documentation.csv,Stakeholder_Report_Tracker.csv was not supplied; separate gap tracker created

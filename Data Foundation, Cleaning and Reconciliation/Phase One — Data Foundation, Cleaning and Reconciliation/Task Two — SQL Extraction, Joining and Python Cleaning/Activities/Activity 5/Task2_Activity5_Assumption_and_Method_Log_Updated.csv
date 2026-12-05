@@ -1,0 +1,8 @@
+assumption_id,trigger_or_issue,method_or_decision,justification,status
+A01,No approved analysis date window supplied,No date filters applied; dates parsed and flagged instead,Avoid unsupported exclusion of valid edge-period records,Open - confirm with supervisor
+A02,Customer-master customer_id does not overlap with sales/events customer_id values,Keep datasets separate; no cross-source customer join,Avoid false customer-level attribution,Unresolved - source owner mapping required
+A03,"Sales and behaviour share customer identifiers, but shared-key semantics and record relationship are not documented",Do not create combined customer-level output; report overlap only,Prevent unsupported relationship and row multiplication,Unresolved - confirm key meaning and expected grain
+A04,Customer last_activity_date has missing values,Retain nulls and add missingness flag; no imputation,No defensible replacement value available,Conditional - business rule required
+A05,Sales net_revenue formula and discount_pct interpretation are not confirmed,Preserve original financial fields; add diagnostic difference only,Avoid changing commercial measures using an assumed formula,Unresolved - finance/source-owner confirmation
+A06,Guide recommends 2-decimal monetary precision,"Create rounded companion fields for unit_price, net_revenue and cost_amount; preserve originals",Reproducible precision standard without overwriting source,Applied in v1
+A07,Guide recommends investigation of duplicate identifiers and retention of most recent complete record,Flag duplicate candidate keys; do not discard rows where selection fields/rule are not sufficiently established,Preserve transaction/event grain and source evidence,Applied as review flag only
