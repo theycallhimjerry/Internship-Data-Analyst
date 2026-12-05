@@ -1,0 +1,4 @@
+left_source,right_source,candidate_key,left_source_rows,right_source_rows,distinct_ids_in_intersection,matched_left_records,unmatched_left_records,matched_right_records,unmatched_right_records,left_match_rate_pct,right_match_rate_pct,actual_inner_join_rows,rows_above_left_matched_count_due_to_multiplication,decision
+customer_master,sales,customer_id,18000,18000,0,0,18000,0,18000,0.0,0.0,0,0,Do not join: no identifier overlap
+customer_master,behaviour_events,customer_id,18000,18000,0,0,18000,0,18000,0.0,0.0,0,0,Do not join: no identifier overlap
+sales,behaviour_events,customer_id,18000,18000,5427,17135,865,17143,857,95.19,95.24,54267,37132,Do not combine until owner confirms relationship and grain; many-to-many multiplication observed

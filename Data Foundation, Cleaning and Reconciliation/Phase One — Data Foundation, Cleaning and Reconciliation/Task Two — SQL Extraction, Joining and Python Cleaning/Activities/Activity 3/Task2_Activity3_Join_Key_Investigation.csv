@@ -1,0 +1,4 @@
+left_source,right_source,candidate_key,evidence_status,left_rows,right_rows,distinct_identifier_intersection,matched_left_records,unmatched_left_records,left_record_match_rate_pct,decision
+customer_master,sales,customer_id,Candidate only; documentation does not confirm shared key semantics,18000,18000,0,0,18000,0.0,Do not join
+customer_master,behaviour_events,customer_id,Candidate only; documentation does not confirm shared key semantics,18000,18000,0,0,18000,0.0,Do not join
+sales,behaviour_events,customer_id,Candidate only; documentation does not confirm shared key semantics,18000,18000,5427,17135,865,95.19,Investigate grain/relationship; not approved for combined output
