@@ -1,1 +1,16 @@
+Phase One — Data Foundation, Cleaning, Reconciliation and Handover
 
+Phase One established the data foundation required for subsequent analytical activities through 
+three key stages: source documentation and initial data-quality assessment (Task One), SQL extraction, 
+join investigation and Python-based data cleaning (Task Two), and reconciliation, quality verification 
+and handover (Task Three). The work examined the Customer Master, Sales Transactions and Customer Behaviour 
+Events datasets, assessing their structure, record counts, candidate keys, completeness, date validity, 
+categorical consistency and numerical fields. Reproducible SQL and Python procedures were developed to 
+extract, prepare and document the datasets while preserving original records and recording material 
+transformations. Join investigations identified unresolved customer identifier relationships and potential 
+many-to-many record multiplication between sales and behaviour data. Source-to-output reconciliation, 
+before-and-after quality assessments and discrepancy registers were prepared to document the results, 
+limitations and outstanding verification requirements. Overall, Phase One produced a traceable set of 
+source profiles, extraction and cleaning evidence, prepared datasets, validation records and a handover 
+pack to support Phase Two. The datasets remain conditionally ready for further analysis, subject to confirmation 
+of unresolved identifier relationships, join logic, financial definitions and source documentation.
