@@ -1,0 +1,11 @@
+Check,Source_or_Comparison,Observed_Evidence,Assessment,Status
+Dataset row counts,Activity 2 profiles vs prepared extracts,"18,000 rows each in Customer Master, Sales and Behaviour",Consistent with prepared dataset profiles,Pass – dataset-level only
+Activity 2 anomalies,Anomaly investigation table,"Customer missing date 2,141; chronology 9,049; Behaviour anomaly flag 9,122",Retained as issues; no unsupported correction,Pass – documented
+Activity 3 numeric associations,Numeric associations table,12 selected pairs; all coefficients have absolute magnitude <0.05,Descriptive correlation only,Pass – scope-limited
+Activity 3 categorical associations,Categorical associations table,5 associations; Cramér's V 0.0067–0.0218,No unsupported significance or causal claims,Pass – descriptive
+Activity 4 primary tests,Activity 4 results workbook,3 tests; raw and Holm-adjusted p-values retained,No primary test rejects at alpha=.05,Pass – conditional
+Supplied validation log,Statistical_Validation_Results.csv audit,"9,069 flag mismatches; 8,966 reversed confidence intervals",Coded records cannot be treated as verified,Fail – remediation required
+Test catalogue,File availability review,Statistical_Test_Catalogue.xlsx not located,Test catalogue mapping not confirmed,Open – obtain file
+Stakeholder tracker,File availability and Task Two gap tracker,Original Stakeholder_Report_Tracker.csv not supplied; Task Two gap tracker is not equivalent,No approval or sign-off inferred,Open – obtain tracker/sign-off
+Cross-source joins,Phase One handover and join evidence,Customer joins unsupported; Sales-Behaviour many-to-many multiplication,Datasets remain separate,Pass – restriction maintained
+Financial KPI definitions,Phase One handover and Activity 2 checks,"Candidate revenue formula differs in all 18,000 Sales rows",No validated revenue/margin conclusions,Open – source-owner definition required
