@@ -1,1 +1,12 @@
-
+Phases One and Two of the Data Analyst internship project focused on establishing a reliable data foundation and 
+analysing business performance using the available datasets. Phase One involved reviewing source documentation, 
+data lineage, assumptions and KPI definitions, followed by profiling the datasets and identifying data-quality 
+issues such as missing values, duplicates, inconsistent formats and reporting-period problems. Phase Two built on 
+this work through five activities covering KPI definition review, sales and revenue performance, customer behaviour 
+and conversion, operational KPI scorecard validation, and integrated commercial KPI analysis. The work included descriptive a
+nalysis, calculation checks, data validation, issue identification and preparation of individual activity reports, validation 
+workbooks and consolidated handover documentation. Both phases provided a structured understanding of the available data and 
+highlighted issues affecting the reliability of business reporting, including unclear KPI formulas, inconsistent calculations, 
+reversed reporting periods and unresolved data mappings. Overall, the analytical work and supporting documentation have been 
+prepared, while outstanding data-quality corrections, KPI clarification and formal validation remain necessary before the 
+findings can be considered fully approved.
