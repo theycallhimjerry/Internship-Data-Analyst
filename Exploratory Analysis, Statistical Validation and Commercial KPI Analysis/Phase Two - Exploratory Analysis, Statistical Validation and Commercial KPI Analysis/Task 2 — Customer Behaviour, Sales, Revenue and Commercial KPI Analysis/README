@@ -1,1 +1,10 @@
 
+Task Two focused on analysing customer behaviour, sales, revenue and commercial KPIs across five 
+activities: KPI definition review, sales and revenue performance, customer behaviour and conversion, 
+operational KPI scorecard validation, and integrated commercial KPI analysis. Source profiling, 
+descriptive analysis, calculation checks and issue registers were completed using the available datasets. 
+However, several measures remain unvalidated because of missing KPI formulas, unclear denominators, 
+inconsistent revenue and AOV calculations, reversed reporting periods, funnel inconsistencies and the 
+absence of approved cross-source mappings. The findings and limitations have been documented, and 
+further action is required to confirm KPI definitions, resolve data discrepancies and recalculate 
+affected measures before final validation and sign-off.
