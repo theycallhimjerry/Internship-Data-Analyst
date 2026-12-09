@@ -1,0 +1,11 @@
+Issue ID,Severity,Area,Evidence,Required action
+A3-01,High,Funnel period validity,"9,014 of 18,000 rows have period_start later than period_end.",Do not interpret period-specific funnel trends until dates are corrected or explained.
+A3-02,High,Funnel stage consistency,"10,956 rows violate a non-increasing stage sequence (engage > view, intent > engage, or purchase > intent).","Confirm whether stage values are counts, distinct users, events, or independently scoped populations."
+A3-03,High,Funnel rate reconciliation,Stored rates do not reconcile to straightforward adjacent-stage or purchase/view ratios in nearly all rows.,"Obtain approved formulas, numerator/denominator and cohort/population rules before publishing conversion rates."
+A3-04,High,Event-to-customer attribution,"18,000 events map to 5,696 distinct customer IDs; repeat events are present.",Do not treat event rows as unique customers or join to customer/commercial tables without validated mapping and grain.
+A3-05,High,Conversion flag meaning,"8,956 event rows have conversion_flag=Yes, but eligible population and meaning of a conversion event are not defined.",Report as event-flag counts only; do not label as customer conversion rate.
+A3-06,Medium,Bounce definition,"9,004 event rows have bounce_flag=Yes; session definition and bounce rule are not documented.",Do not infer a bounce rate at session/customer level.
+A3-07,Medium,Engagement score,"Event-level score is present (0.02–100); inputs, weights, time window and aggregation rule are absent.",Keep descriptive event-level summaries separate; do not create customer-level engagement KPI.
+A3-08,High,Dashboard adoption definition,"adoption_pct is present but denominator, eligible audience, time window and unit confirmation are not supplied.",Treat as a supplied field only; do not equate it with customer conversion or claim validated adoption KPI.
+A3-09,Medium,Dashboard missingness,"feedback_score missing in 729 rows; improvement_action missing in 1,635 rows.",Retain missingness and request handling rules; do not impute.
+A3-10,Medium,Flag definitions,anomaly_flag and validated_flag are populated but definitions and operational rules are not provided.,Do not assume flagged rows are excluded or validated solely from these labels.
