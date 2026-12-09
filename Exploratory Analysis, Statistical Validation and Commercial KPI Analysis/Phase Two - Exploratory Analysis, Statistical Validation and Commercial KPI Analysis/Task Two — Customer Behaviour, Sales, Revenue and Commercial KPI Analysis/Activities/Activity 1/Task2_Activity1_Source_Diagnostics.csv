@@ -1,0 +1,11 @@
+Check,Observed result,Interpretation
+Catalogue row count,18000,Expected usable catalogue content must be identifiable by KPI name and readable definition.
+Distinct kpi_name values,16321,"Most kpi_name values are code-like identifiers (e.g. C79898), not readable KPI names."
+Distinct definition_code values,16288,definition_code contains code-like IDs rather than definition text.
+Distinct calculation_method values,16267,calculation_method contains code-like IDs rather than formulas.
+Unit categories,"Count, Currency, Days, Percent, Ratio, Score",Units are mixed across generic catalogue rows; cannot assign them to the six approved KPIs.
+Catalogue status counts,"{'Draft': 6054, 'Retired': 5988, 'Active': 5958}","Records include Draft, Active and Retired; individual core KPI entries cannot be reliably identified."
+Scorecard row count,18000,Scorecard rows exist but need traceable KPI definitions.
+Distinct scorecard kpi_name values,16351,kpi_name values are code-like and do not match the six JSON KPI names.
+Scorecard measure date range,2023-01-01 to 2025-09-29,Date range alone does not establish the reporting-period rule.
+Scorecard missing previous_actual,776,Missing previous values should be addressed before change analysis.
