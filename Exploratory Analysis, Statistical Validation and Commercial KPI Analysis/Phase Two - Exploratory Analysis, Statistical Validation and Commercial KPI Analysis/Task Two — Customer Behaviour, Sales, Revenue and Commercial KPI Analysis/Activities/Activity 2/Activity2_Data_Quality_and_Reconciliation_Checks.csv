@@ -1,0 +1,17 @@
+Source,Check,Observed result,Interpretation / action,Status
+Sales_Transaction_Cleaned.csv,Rows and columns,"18,000 rows × 22 columns","Use as the transaction-level source extract, subject to field validation.",Profiled
+Sales_Transaction_Cleaned.csv,Transaction ID duplicates,0,No duplicate transaction IDs detected in this file.,Pass
+Sales_Transaction_Cleaned.csv,Candidate revenue formula,"18,000 of 18,000 rows differ by > 0.02",Stored net_revenue does not reconcile to the candidate quantity × unit price × (1 − discount%) formula. Obtain approved financial definition and adjustment rules.,Blocker
+Sales_Transaction_Cleaned.csv,Customer ID overlap / join,Phase One review found no usable customer ID overlap with Customer Master / Behaviour prepared extracts,Do not infer customer-level sales or behaviour relationships without a validated crosswalk.,Blocker
+Sales_Performance_Workbook.xlsx,Rows,"18,000",Workbook is available for review.,Profiled
+Sales_Performance_Workbook.xlsx,Period start after period end,"8,952 of 18,000",Period boundaries are invalid on these rows; do not use period comparisons without correction/source explanation.,Blocker
+Sales_Performance_Workbook.xlsx,AOV reconciliation,"18,000 of 18,000 rows differ by > 0.02","Stored AOV does not reconcile to net_revenue ÷ order_count; confirm order grain, revenue definition and AOV formula.",Blocker
+Revenue_Trend_Decomposition.xlsx,Rows,"18,000",Workbook contains observed revenue and trend/seasonal/residual components.,Profiled
+Revenue_Trend_Decomposition.xlsx,Additive reconstruction,"18,000 of 18,000 rows differ by > 0.02","Observed revenue does not equal trend + seasonal + residual; confirm decomposition model, transformations and units.",Blocker
+Channel_Performance_Compare.xlsx,Period start after period end,"9,035 of 18,000",Channel period boundaries are invalid on these rows; time-based channel comparison is not yet reliable.,Blocker
+Revenue_KPI_Daily.csv,Rows and date range,"18,000 rows; 2023-01-01 to 2025-09-29","The file includes several KPI categories, not revenue alone; isolate and validate categories before interpreting as revenue.",Profiled
+Revenue_KPI_Daily.csv,KPI category mix,"{'Engagement': 1864, 'Customer Retention': 1822, 'Conversion Rate': 1817, 'Segment Growth': 1801, 'Revenue': 1800, 'Average Order Value': 1793, 'Operational Efficiency': 1784, 'Churn Rate': 1783, 'Demand Accuracy': 1777, 'Sales Volume': 1759}","Categories include revenue, AOV, churn, conversion, engagement, sales volume and other metrics. This is a mixed KPI fact table.",Requires mapping
+Revenue_KPI_Daily.csv,Achievement percentage check,0 mismatches,achievement_pct is arithmetically consistent with actual_value ÷ target_value × 100 at 0.1 percentage-point tolerance; this does not validate the meaning or unit of actuals/targets.,Arithmetic pass
+Revenue_KPI_Daily.csv,Variance check,"18,000 mismatches",variance does not consistently equal actual_value − target_value; obtain variance sign convention and calculation rule.,Blocker
+Revenue_KPI_Daily.csv,Missing prior-period fields,prior_period_value: 732; period_change_pct: 733,Prior-period comparisons are incomplete; confirm whether missingness is expected for first periods or due to missing records.,Requires investigation
+Revenue_KPI_Daily.csv,Duplicate measure dates,"16,997 repeated dates","Repeated dates are expected only if grain includes KPI, region and channel; document the composite key and aggregation rules.",Requires mapping
